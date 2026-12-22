@@ -1,0 +1,6 @@
+{
+  "name": "琉璃聊",
+  "description": "仿 iOS 液态玻璃风格的即时通讯应用，支持私聊、群聊管理、好友申请、朋友圈、语音照片视频文件消息、表情包、消息撤回、拍一拍与音视频通话。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

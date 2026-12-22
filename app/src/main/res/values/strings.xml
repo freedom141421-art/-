@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">琉璃聊</string>
+    <string name="tab_messages">消息</string>
+    <string name="tab_contacts">联系人</string>
+    <string name="tab_moments">动态</string>
+    <string name="tab_profile">我</string>
+    <string name="local_mode_notice">本地加密存储模式 · 账号与记录仅保存在本设备</string>
+    <string name="auth_login">登录</string>
+    <string name="auth_register">注册</string>
+    <string name="search_hint">搜索联系人、群聊或消息</string>
+    <string name="empty_messages_title">还没有消息记录</string>
+    <string name="empty_messages_subtitle">去联系人页面找好友聊聊，或右上角发起群聊</string>
+    <string name="permission_mic_needed">需要麦克风权限才能录制真实语音</string>
+    <string name="permission_camera_needed">需要相机权限才能开启视频通话画面</string>
+</resources>
